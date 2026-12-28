@@ -251,7 +251,7 @@ export default function App() {
       <style>{`@page { size: ${paper.w}mm ${paper.h}mm; margin: ${m.top}mm ${m.right}mm ${m.bottom}mm ${m.left}mm; }`}</style>
 
       <div className="titlebar">
-        <span className="logo">CV Editor</span>
+        <span className="logo">File Editor</span>
         <input className="docname" aria-label="Document name" value={name} onChange={(e) => setName(e.target.value)} />
         <span className="status">{status}</span>
         <button type="button" className="primary" onClick={actions.open}>Open PDF / Word</button>

@@ -1,4 +1,4 @@
-# CV Editor
+# File Editor
 
 A Word-style editor for CVs that opens PDF and Word files and saves both.
 Everything runs in the browser; no file is uploaded.

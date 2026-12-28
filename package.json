@@ -1,5 +1,5 @@
 {
-  "name": "cv-editor",
+  "name": "file-editor",
   "version": "1.0.0",
   "scripts": {
     "test": "vitest run",
