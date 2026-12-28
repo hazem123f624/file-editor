@@ -1,0 +1,39 @@
+{
+  "name": "cv-editor",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@tiptap/core": "^3.35.3",
+    "@tiptap/extension-highlight": "^3.35.3",
+    "@tiptap/extension-image": "^3.35.3",
+    "@tiptap/extension-subscript": "^3.35.3",
+    "@tiptap/extension-superscript": "^3.35.3",
+    "@tiptap/extension-table": "^3.35.3",
+    "@tiptap/extension-text-align": "^3.35.3",
+    "@tiptap/extension-text-style": "^3.35.3",
+    "@tiptap/pm": "^3.35.3",
+    "@tiptap/react": "^3.35.3",
+    "@tiptap/starter-kit": "^3.35.3",
+    "docx": "^9.21.0",
+    "jszip": "^3.10.2",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jsdom": "^31.3.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
